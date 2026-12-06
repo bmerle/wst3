@@ -25,6 +25,8 @@ Compute and visualize how a 3D **stress tensor** transforms when the **coordinat
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=stress_tensor_rotation.ipynb) Rotate stress tensor
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/stress_tensor_rotation.ipynb) Rotate stress tensor
+
 ---
 
 ### 2. `find_principal_stresses.ipynb`
@@ -42,6 +44,8 @@ Given a general (non-diagonal) stress tensor, find the **principal stresses and 
 - Symmetry and degeneracy of stress tensors (handling repeated eigenvalues)
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=find_principal_stresses.ipynb) Find principal stresses from tensor
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/find_principal_stresses.ipynb) Find principal stresses from tensor
 
 ---
 
@@ -69,6 +73,8 @@ Compute and visualize the **directional dependence of Young’s modulus** for an
 - The script evaluates this on a uniform grid over the unit sphere and returns E in GPa provided you are providing S_ij in GPa^-1.
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=anisotropic_young_modulus.ipynb) Anisotropic Young's modulus calculation
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/anisotropic_young_modulus.ipynb) Anisotropic Young's modulus calculation
 
 ---
 
@@ -110,6 +116,8 @@ Compute the **Schmid factors** for the 12 slip systems in a **face-centered cubi
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded fcc crystal
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded fcc crystal
+
 ---
 
 ### 6. `bcc_schmid.ipynb`
@@ -128,6 +136,8 @@ Compute the **Schmid factors** for the primary 12 slip systems in a **body-cente
 - Schmid’s law: m = cos(φ) · cos(λ)
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded bcc crystal
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_schmid.ipynb) Calculate Schmid factor from uniaxially loaded bcc polycrystal
 
 ---
 
@@ -150,6 +160,8 @@ Compute the **Taylor factor M** for **face-centered cubic (FCC)** crystals under
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded fcc polycrystal
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded fcc polycrystal
+
 ---
 
 ### 8. `bcc_taylor_uniaxial.ipynb`
@@ -168,6 +180,8 @@ Compute the **Taylor factor M** for **body-centered cubic (BCC)** crystals under
 - Taylor factor: M=​∑∣γs​∣ / ε
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded bcc polycrystal
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded bcc polycrystal
 
 ## Requirements
 
@@ -190,28 +204,30 @@ Compute the **Taylor factor M** for **body-centered cubic (BCC)** crystals under
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=anisotropic_young_modulus.ipynb) Anisotropic Young's modulus calculation
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/anisotropic_young_modulus.ipynb) Anisotropic Young's modulus calculation
-
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=stress_tensor_rotation.ipynb) Rotate stress tensor
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/stress_tensor_rotation.ipynb) Rotate stress tensor
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=find_principal_stresses.ipynb) Find principal stresses from tensor
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/find_principal_stresses.ipynb) Find principal stresses from tensor
-
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded fcc crystal
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded fcc crystal
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded bcc crystal
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_schmid.ipynb) Calculate Schmid factor from uniaxially loaded bcc polycrystal
-
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded fcc polycrystal
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded fcc polycrystal
-
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded bcc polycrystal
+
+## Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/anisotropic_young_modulus.ipynb) Anisotropic Young's modulus calculation
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/stress_tensor_rotation.ipynb) Rotate stress tensor
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/find_principal_stresses.ipynb) Find principal stresses from tensor
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded fcc crystal
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_schmid.ipynb) Calculate Schmid factor from uniaxially loaded bcc polycrystal
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded fcc polycrystal
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded bcc polycrystal
