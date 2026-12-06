@@ -190,14 +190,28 @@ Compute the **Taylor factor M** for **body-centered cubic (BCC)** crystals under
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=anisotropic_young_modulus.ipynb) Anisotropic Young's modulus calculation
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/anisotropic_young_modulus.ipynb) Anisotropic Young's modulus calculation
+
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=stress_tensor_rotation.ipynb) Rotate stress tensor
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/stress_tensor_rotation.ipynb) Rotate stress tensor
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=find_principal_stresses.ipynb) Find principal stresses from tensor
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/find_principal_stresses.ipynb) Find principal stresses from tensor
+
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded fcc crystal
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded fcc crystal
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_schmid.ipynb) Calculate Schmid factors from uniaxially loaded bcc crystal
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_schmid.ipynb) Calculate Schmid factor from uniaxially loaded bcc polycrystal
+
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded fcc polycrystal
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded fcc polycrystal
+
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded bcc polycrystal
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_taylor_uniaxial.ipynb) Calculate Taylor factor from uniaxially loaded bcc polycrystal
