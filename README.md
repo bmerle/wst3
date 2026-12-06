@@ -23,9 +23,7 @@ Compute and visualize how a 3D **stress tensor** transforms when the **coordinat
 - Passive coordinate transformations
 - Rotation matrices and their order effects 
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=stress_tensor_rotation.ipynb) Rotate stress tensor
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/stress_tensor_rotation.ipynb) Rotate stress tensor
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=stress_tensor_rotation.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/stress_tensor_rotation.ipynb)
 
 ---
 
