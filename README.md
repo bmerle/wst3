@@ -2,7 +2,7 @@
 
 This repository contains a set of Jupyter notebooks for studying **stress tensors**, **coordinate transformations**, **anisotropic elasticity** and **activation of slip systems** in **cubic single crystals** and **polycrystals**, for teaching materials science and solid mechanics.
 
-It was developped for the WST3 materials science lecture at Kassel University.
+It was developed for the WST3 materials science lecture at Kassel University.
 
 Each notebook is designed to be self-contained, combining theoretical explanations with numerical computation and visualization.
 
@@ -58,38 +58,44 @@ Compute and visualize the **directional dependence of Young’s modulus** for an
 - Visualizes the results using 3D polar plots or surface maps
 
 **Key Concepts:**
-- Anisotropy and compliance tensor S_ijkl
+- Anisotropy and compliance tensor <i>S<sub>ijkl</sub></i>
 - Direction-dependent elastic properties
 - Material symmetry and mechanical anisotropy
 
 #### Formula
 
-- For cubic crystals, the directional Young’s modulus is given by:
-1/E(n) = S11 - 2 * (S11 - S12 - 0.5*S44) * (n1^2 n2^2 + n2^2 n3^2 + n3^2 n1^2)
-- The script evaluates this on a uniform grid over the unit sphere and returns E in GPa provided you are providing S_ij in GPa^-1.
+For cubic crystals, the directional Young’s modulus is given by:
+
+<p align="center">
+1/<i>E</i>(<b>n</b>) = <i>S</i><sub>11</sub> − 2 (<i>S</i><sub>11</sub> − <i>S</i><sub>12</sub> − ½ <i>S</i><sub>44</sub>) (<i>n</i><sub>1</sub><sup>2</sup><i>n</i><sub>2</sub><sup>2</sup> + <i>n</i><sub>2</sub><sup>2</sup><i>n</i><sub>3</sub><sup>2</sup> + <i>n</i><sub>3</sub><sup>2</sup><i>n</i><sub>1</sub><sup>2</sup>)
+</p>
+
+where <b>n</b> = (<i>n</i><sub>1</sub>, <i>n</i><sub>2</sub>, <i>n</i><sub>3</sub>) is the unit vector along the direction considered. The script evaluates this on a uniform grid over the unit sphere and returns <i>E</i> in GPa, provided the compliances <i>S<sub>ij</sub></i> are given in GPa<sup>−1</sup>.
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=anisotropic_young_modulus.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/anisotropic_young_modulus.ipynb)
 
 ---
 
-### 3b. `Standalone Python script anisotropic-young-modulus_cubic-materials_from_compliance_colored.py`
+### 3b. Standalone Python script `anisotropic-young-modulus_cubic-materials_from_compliance_colored.py`
 Alternative to the Jupyter Notebook - faster way to generate figures for multiple materials
 
-Run the script with your compliances (in GPa^-1), for instance:
+Run the script with your compliances (in GPa<sup>−1</sup>), for instance:
 
-*python anisotropic-young-modulus_cubic-materials_from_compliance_colored.py --S11 0.014928 --S12 -0.006259 --S44 0.013280 --material Cu*
+```bash
+python anisotropic-young-modulus_cubic-materials_from_compliance_colored.py --S11 0.014928 --S12 -0.006259 --S44 0.013280 --material Cu
+```
 
 | Argument | Type | Required | Description |
 |-----------|------|-----------|--------------|
-| `--S11` | float | ✓ | Compliance S11 in GPa^-1 |
-| `--S12` | float | ✓ | Compliance S12 in GPa^-1 |
-| `--S44` | float | ✓ | Compliance S44 in GPa^-1 |
+| `--S11` | float | ✓ | Compliance <i>S</i><sub>11</sub> in GPa<sup>−1</sup> |
+| `--S12` | float | ✓ | Compliance <i>S</i><sub>12</sub> in GPa<sup>−1</sup> |
+| `--S44` | float | ✓ | Compliance <i>S</i><sub>44</sub> in GPa<sup>−1</sup> |
 | `--material` | str | ✗ | Material name (used in plot title & filename) |
 | `--samples` | int | ✗ | Angular grid resolution (default: 200) |
 | `--cmap` | str | ✗ | Colormap name (default: turbo) |
 
 - Output image will be saved as: {material} - Young's Modulus (GPa).png
-- Input S_ij in GPa^-1 → Output E in GPa
+- Input <i>S<sub>ij</sub></i> in GPa<sup>−1</sup> → output <i>E</i> in GPa
 - Increase `--samples` for smoother surfaces (higher runtime)
 
 ---
@@ -101,12 +107,12 @@ Compute the **Schmid factors** for the 12 slip systems in a **face-centered cubi
 **Features:**
 - User-defined loading direction `[u v w]`  
 - Computes Schmid factors for all **{111}⟨110⟩** slip systems  
-- Prints a sorted table including φ, λ, cosines, and Schmid factor *m*  
+- Prints a sorted table including <i>φ</i>, <i>λ</i>, their cosines, and the Schmid factor <i>m</i>  
 - Produces a 3D visualization of the strongest slip systems
 
 **Key Concepts:**
 - FCC slip geometry: 4 {111} planes × 3 in-plane ⟨110⟩ directions = 12 slip systems  
-- Schmid’s law: m = cos(φ) · cos(λ)
+- Schmid’s law: <i>m</i> = cos <i>φ</i> · cos <i>λ</i>
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_schmid.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_schmid.ipynb)
 
@@ -120,12 +126,12 @@ Compute the **Schmid factors** for the primary 12 slip systems in a **body-cente
 **Features:**
 - User-defined loading direction `[u v w]`  
 - Computes Schmid factors for all **{110}⟨111⟩** slip systems  
-- Prints a sorted table including φ, λ, cosines, and Schmid factor *m*  
+- Prints a sorted table including <i>φ</i>, <i>λ</i>, their cosines, and the Schmid factor <i>m</i>  
 - Produces a 3D visualization of the strongest slip systems
 
 **Key Concepts:**
 - BCC slip geometry: 6 {110} planes × 2 independent ⟨111⟩ directions = 12 systems  
-- Schmid’s law: m = cos(φ) · cos(λ)
+- Schmid’s law: <i>m</i> = cos <i>φ</i> · cos <i>λ</i>
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_schmid.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_schmid.ipynb)
 
@@ -136,17 +142,17 @@ Compute the **Schmid factors** for the primary 12 slip systems in a **body-cente
 ![Taylor Factor for FCC polycrystal with 1000 grains](images/Taylor_Factor_fcc.png)
 
 **Purpose:**  
-Compute the **Taylor factor M** for **face-centered cubic (FCC)** crystals under uniaxial loading, for both single crystals and random polycrystals.
+Compute the **Taylor factor <i>M</i>** for **face-centered cubic (FCC)** crystals under uniaxial loading, for both single crystals and random polycrystals.
 
 **Features:**
-- Computes M for a single crystal with user-defined Euler angles in Bunge convention (ϕ1,Φ,ϕ2), e.g. single crystal with [100] ∥ loading direction
+- Computes <i>M</i> for a single crystal with user-defined Euler angles in Bunge convention (<i>φ</i><sub>1</sub>, <i>Φ</i>, <i>φ</i><sub>2</sub>), e.g. single crystal with [100] ∥ loading direction
 - Solves for slip shear on a minimal set of slip systems via L1 minimization (linear programming)
 - Generates many random grain orientations (uniform on SO(3)) to model a random polycrystal
-- Computes and plots the distribution of Taylor factors M for the polycrystal
+- Computes and plots the distribution of Taylor factors <i>M</i> for the polycrystal
 
 **Key Concepts:**
 - FCC slip geometry: 4 {111} planes × 3 in-plane ⟨110⟩ directions = 12 slip systems  
-- Taylor factor: M=​∑∣γs​∣ / ε
+- Taylor factor: <i>M</i> = Σ<sub><i>s</i></sub> |<i>γ<sub>s</sub></i>| / <i>ε</i>
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=fcc_taylor_uniaxial.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/fcc_taylor_uniaxial.ipynb)
 
@@ -154,18 +160,18 @@ Compute the **Taylor factor M** for **face-centered cubic (FCC)** crystals under
 
 ### 8. `bcc_taylor_uniaxial.ipynb`
 **Purpose:**  
-Compute the **Taylor factor M** for **body-centered cubic (BCC)** crystals under uniaxial loading, for both single crystals and random polycrystals.
+Compute the **Taylor factor <i>M</i>** for **body-centered cubic (BCC)** crystals under uniaxial loading, for both single crystals and random polycrystals.
 
 **Features:**
 - Generates BCC slip systems from {110}⟨111⟩ (default, room temperature), optionally {112}⟨111⟩ and {123}⟨111⟩ for higher temperatures
-- Computes M for a single crystal with user-defined Euler angles in Bunge convention (ϕ1,Φ,ϕ2), e.g. single crystal with [100] ∥ loading direction
+- Computes <i>M</i> for a single crystal with user-defined Euler angles in Bunge convention (<i>φ</i><sub>1</sub>, <i>Φ</i>, <i>φ</i><sub>2</sub>), e.g. single crystal with [100] ∥ loading direction
 - Solves for slip shear on a minimal set of slip systems via L1 minimization (linear programming)
 - Generates many random grain orientations (uniform on SO(3)) to model a random polycrystal
-- Computes and plots the distribution of Taylor factors M for the polycrystal
+- Computes and plots the distribution of Taylor factors <i>M</i> for the polycrystal
 
 **Key Concepts:**
 - BCC slip geometry: 6 {110} planes × 2 independent ⟨111⟩ directions = 12 systems at room temperature (48 at elevated temperatures)
-- Taylor factor: M=​∑∣γs​∣ / ε
+- Taylor factor: <i>M</i> = Σ<sub><i>s</i></sub> |<i>γ<sub>s</sub></i>| / <i>ε</i>
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bmerle/wst3/main?filepath=bcc_taylor_uniaxial.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bmerle/wst3/blob/main/bcc_taylor_uniaxial.ipynb)
 
